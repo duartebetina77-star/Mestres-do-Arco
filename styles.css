@@ -342,6 +342,21 @@ h2 {
   border-color: rgba(255, 123, 50, 0.55);
 }
 
+.demo-link-wrap {
+  margin: 0 0 18px;
+}
+
+.demo-link {
+  color: var(--accent-light);
+  font-size: 11px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.demo-link:hover {
+  text-decoration: underline;
+}
+
 .learning-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -794,6 +809,16 @@ h3 {
   color: #818789;
   font-size: 11px;
   line-height: 1.6;
+}
+
+.credential-note {
+  margin: 10px 0 0;
+  padding: 12px 14px;
+  border-left: 2px solid var(--accent);
+  color: #c2b9ae;
+  background: rgba(255, 123, 50, 0.055);
+  font-size: 11px;
+  line-height: 1.65;
 }
 
 .site-footer {

@@ -1,12 +1,14 @@
 # Mestres do Arco
 
-Vitrine e trilhas de aprendizagem responsivas do guia digital Mestres do Arco. Soldagem e caldeiraria ficam em seções independentes, cada uma com leituras, vocabulário e quizzes interativos. O checkout é feito pela Kiwify; o site não recebe dados de cartão.
+Vitrine responsiva do material preparatório Mestres do Arco. A página pública apresenta separadamente as trilhas planejadas de soldagem e caldeiraria, sem expor as aulas ou quizzes de demonstração. O checkout é feito pela Kiwify; o site não recebe dados de cartão.
 
 ## Checkout configurado
 
 O botão de compra está apontando para o checkout público da Kiwify. O preço exibido na vitrine é R$ 40,00; confirme que o preço no checkout e o material entregue na Kiwify correspondem à oferta.
 
-O site inclui módulos introdutórios e quizzes separados sobre soldagem e caldeiraria. O conteúdo é informativo e não substitui treinamento prático, qualificação, normas ou supervisão profissional.
+Cada curso tem 114 módulos planejados, ainda em desenvolvimento e revisão técnica. O site público informa claramente esse estado e não apresenta o certificado como reconhecimento profissional.
+
+Descreva a oferta como curso preparatório. O certificado emitido é de conclusão e pode não ser aceito por empresas; não o apresente como habilitação ou reconhecimento profissional.
 
 Para trocar o checkout, abra `app.js` e atualize `checkoutUrl` com o novo link HTTPS:
 
@@ -20,8 +22,9 @@ Não coloque senhas, tokens ou chaves privadas neste site; links públicos de ch
 
 ## Arquivos
 
-- `index.html`: conteúdo e estrutura da página.
-- `styles.css`: layout responsivo e estilos.
-- `app.js`: link de checkout e ano do rodapé.
+- `index.html`: vitrine pública e descrição dos cursos preparatórios.
+- `styles.css`: layout responsivo.
+- `app.js`: link seguro do checkout e ano do rodapé.
+- `.github/workflows/pages.yml`: publicação do site público no GitHub Pages.
 
-Este é um site estático; pode ser publicado em um serviço de hospedagem de páginas estáticas. A entrega do APK após a confirmação deve ser configurada na própria Kiwify.
+Este é um site estático. A cobrança e a entrega do material devem corresponder à oferta e à configuração feitas na Kiwify. A estrutura dos cursos ainda está em desenvolvimento e revisão técnica; não apresente módulos planejados como conteúdo já disponível.
