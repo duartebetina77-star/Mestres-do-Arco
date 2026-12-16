@@ -1,10 +1,12 @@
 # Mestres do Arco
 
-Vitrine responsiva do aplicativo Android Mestres do Arco, com checkout pela Kiwify. O site não recebe dados de cartão: o botão leva o comprador ao checkout hospedado pela Kiwify.
+Vitrine e trilhas de aprendizagem responsivas do guia digital Mestres do Arco. Soldagem e caldeiraria ficam em seções independentes, cada uma com leituras, vocabulário e quizzes interativos. O checkout é feito pela Kiwify; o site não recebe dados de cartão.
 
 ## Checkout configurado
 
-O botão de compra está apontando para o checkout público da Kiwify. O preço exibido na vitrine é R$ 40,00; confirme que o preço no checkout e o APK e as instruções de acesso na área de entrega da Kiwify também estão corretos.
+O botão de compra está apontando para o checkout público da Kiwify. O preço exibido na vitrine é R$ 40,00; confirme que o preço no checkout e o material entregue na Kiwify correspondem à oferta.
+
+O site inclui módulos introdutórios e quizzes separados sobre soldagem e caldeiraria. O conteúdo é informativo e não substitui treinamento prático, qualificação, normas ou supervisão profissional.
 
 Para trocar o checkout, abra `app.js` e atualize `checkoutUrl` com o novo link HTTPS:
 

@@ -3,8 +3,32 @@ const checkoutUrl = "https://kiwify.app/sf03clJ";
 const buyButton = document.querySelector("#buy-button");
 const checkoutStatus = document.querySelector("#checkout-status");
 const year = document.querySelector("#year");
+const quizzes = document.querySelectorAll(".quiz-card");
 
 year.textContent = new Date().getFullYear();
+
+quizzes.forEach((quiz) => {
+  quiz.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const feedback = quiz.querySelector(".quiz-feedback");
+    const answer = quiz.querySelector('input[type="radio"]:checked');
+
+    feedback.classList.remove("is-correct", "is-incorrect");
+    if (!answer) {
+      feedback.textContent = "Selecione uma alternativa antes de conferir.";
+      feedback.classList.add("is-incorrect");
+      return;
+    }
+
+    if (answer.value === quiz.dataset.answer) {
+      feedback.textContent = `Resposta correta! ${quiz.dataset.explanation}`;
+      feedback.classList.add("is-correct");
+    } else {
+      feedback.textContent = `Ainda não. Reveja o módulo e tente novamente. ${quiz.dataset.explanation}`;
+      feedback.classList.add("is-incorrect");
+    }
+  });
+});
 
 if (checkoutUrl) {
   try {
