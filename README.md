@@ -1,6 +1,6 @@
-# Mestres do Arco
+# Mestres do Trabalho
 
-Vitrine responsiva do material preparatório Mestres do Arco. A página pública apresenta separadamente as trilhas planejadas de soldagem e caldeiraria, sem expor as aulas ou quizzes de demonstração. O checkout é feito pela Kiwify; o site não recebe dados de cartão.
+Vitrine responsiva do material preparatório Mestres do Trabalho. A página pública apresenta separadamente as trilhas planejadas de soldagem e caldeiraria, sem expor as aulas ou quizzes de demonstração. O checkout é feito pela Kiwify; o site não recebe dados de cartão.
 
 ## Checkout configurado
 
