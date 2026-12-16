@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duartebetina77-star.github.io/Mestres-do-Arco/sitemap.xml

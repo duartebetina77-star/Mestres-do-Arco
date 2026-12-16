@@ -4,7 +4,7 @@ Vitrine responsiva do aplicativo Android Mestres do Arco, com checkout pela Kiwi
 
 ## Checkout configurado
 
-O botão de compra está apontando para o checkout público da Kiwify. Confirme que o APK e as instruções de acesso estão configurados na área de entrega do produto na Kiwify.
+O botão de compra está apontando para o checkout público da Kiwify. O preço exibido na vitrine é R$ 40,00; confirme que o preço no checkout e o APK e as instruções de acesso na área de entrega da Kiwify também estão corretos.
 
 Para trocar o checkout, abra `app.js` e atualize `checkoutUrl` com o novo link HTTPS:
 
