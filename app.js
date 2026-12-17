@@ -1,4 +1,4 @@
-const checkoutUrl = "https://kiwify.app/sf03clJ";
+const checkoutUrl = "https://pay.kiwify.com.br/NK7rZ0H";
 
 const buyButton = document.querySelector("#buy-button");
 const checkoutStatus = document.querySelector("#checkout-status");

@@ -6,14 +6,14 @@ Vitrine responsiva do material preparatório Mestres do Trabalho. A página púb
 
 O botão de compra está apontando para o checkout público da Kiwify. O preço exibido na vitrine é R$ 40,00; confirme que o preço no checkout e o material entregue na Kiwify correspondem à oferta.
 
-Cada curso tem 114 módulos planejados, ainda em desenvolvimento e revisão técnica. O site público informa claramente esse estado e não apresenta o certificado como reconhecimento profissional.
+Cada trilha tem 114 módulos, totalizando 228 módulos planejados. O conteúdo completo ainda deve ser concluído e revisado tecnicamente antes de afirmar que está disponível integralmente. O site não apresenta o certificado como reconhecimento profissional.
 
 Descreva a oferta como curso preparatório. O certificado emitido é de conclusão e pode não ser aceito por empresas; não o apresente como habilitação ou reconhecimento profissional.
 
 Para trocar o checkout, abra `app.js` e atualize `checkoutUrl` com o novo link HTTPS:
 
    ```js
-   const checkoutUrl = "https://kiwify.app/seu-link";
+   const checkoutUrl = "https://pay.kiwify.com.br/NK7rZ0H";
    ```
 
 Depois, publique o site novamente e teste o botão em celular e computador.
